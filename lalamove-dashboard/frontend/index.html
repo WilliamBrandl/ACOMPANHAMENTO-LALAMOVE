@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lalamove - Controle Diário e Mensal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="header">
+    <img src="assets/Logo La Belle.png" alt="Logo da Empresa" class="logo">
+    <h1>Controle de Corridas</h1>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h2>➕ Adicionar Corrida</h2>
+      <form id="formCorrida">
+        <div class="form-grid">
+          <input type="date" id="data" required>
+          <input type="text" id="cliente" placeholder="Cliente" required>
+          <input type="text" id="partida" placeholder="Endereço de Partida" required>
+          <input type="text" id="destino" placeholder="Endereço de Destino" required>
+          <input type="number" id="valor" placeholder="Valor (R$)" step="0.01" required>
+        </div>
+        <button type="submit" class="btn">Salvar Corrida</button>
+      </form>
+    </section>
+
+    <section class="dashboard">
+      <h2>📊 Acompanhamento Financeiro</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>💰 Média Semanal</h3>
+          <p id="mediaSemanal">R$ 0,00</p>
+        </div>
+      </div>
+      <div class="charts">
+        <canvas id="graficoDia"></canvas>
+        <canvas id="graficoMes"></canvas>
+      </div>
+    </section>
+
+    <section class="lista">
+      <h2>🧾 Corridas Recentes</h2>
+      <table id="tabelaCorridas">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Mês</th>
+            <th>Cliente</th>
+            <th>Partida</th>
+            <th>Destino</th>
+            <th>Valor (R$)</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Desenvolvido por William Hartwig Brandl</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
